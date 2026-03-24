@@ -5,6 +5,7 @@
 
 Here are some ideas to get you started:
 -->
+- Oregon State University Physics undergraduate student
 - 🔭 I’m currently working on Plasma Lamp Modeling
 - 🤔 I’m looking for help with Angler  
   <!--
